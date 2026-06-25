@@ -1,0 +1,272 @@
+/* ==========================================================================
+   全体の設定
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #333333;
+    background-color: #e6f2ff !important; /* 確実に薄いブルーの背景が出るように設定 */
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 共通セクション設定 */
+.section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #0052cc; 
+    letter-spacing: 2px;
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: #0088cc; 
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   1. ヘッダー (会社名とナビゲーション)
+   ========================================================================== */
+.header {
+    background-color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(0, 82, 204, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #0052cc;
+    letter-spacing: 1px;
+}
+
+.nav a {
+    margin-left: 20px;
+    font-weight: 700;
+    color: #4a5568;
+    font-size: 0.95rem;
+}
+
+.nav a:hover {
+    color: #0052cc;
+}
+
+/* ==========================================================================
+   メインビジュアル (Hero)
+   ========================================================================== */
+.hero {
+    /* 青から水色への鮮やかなグラデーション背景 */
+    background: linear-gradient(135deg, #0052cc 0%, #00a3ff 100%) !important; 
+    color: #ffffff;
+    padding: 140px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   2. 「どんな会社か」の紹介文 (ABOUT)
+   ========================================================================== */
+.about-section {
+    background-color: #e6f2ff; /* 薄いブルーの背景 */
+}
+
+.about-text {
+    max-width: 750px;
+    margin: 0 auto;
+    background: #ffffff !important; /* 白いボックス */
+    padding: 40px;
+    border-radius: 20px; 
+    box-shadow: 0 10px 30px rgba(0, 82, 204, 0.08);
+    text-align: left;
+    border-left: 8px solid #0052cc; 
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   3. 「サービス内容」 (SERVICES)
+   ========================================================================== */
+.services-section {
+    background-color: #ffffff !important; /* 背景を白に切り替え */
+}
+
+.services-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #f0f7ff !important; /* カードの中を薄い青に */
+    flex: 1;
+    min-width: 280px;
+    padding: 40px 30px;
+    border-radius: 24px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 35px rgba(0, 82, 204, 0.15);
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 1.3rem;
+    color: #0052cc;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   4. 「お問い合わせ先」 (CONTACT)
+   ========================================================================== */
+.contact-section {
+    background-color: #0052cc !important; /* 濃いブルーの背景 */
+    color: #ffffff;
+}
+
+.contact-section .section-title {
+    color: #ffffff;
+}
+.contact-section .section-subtitle {
+    color: #00d2ff;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.contact-lead {
+    font-weight: 700;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.contact-info {
+    margin-bottom: 35px;
+    text-align: left;
+    background: #ffffff !important;
+    color: #333333;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.contact-info span {
+    color: #0052cc;
+    font-size: 1.2rem;
+}
+
+/* 黄色のポップなボタン */
+.contact-button {
+    display: inline-block;
+    background-color: #ffcc00 !important; 
+    color: #003380 !important;
+    font-weight: 900;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 20px rgba(255, 204, 0, 0.4);
+}
+
+.contact-button:hover {
+    background-color: #ffe066 !important;
+    transform: scale(1.05);
+}
+
+/* ==========================================================================
+   フッター
+   ========================================================================== */
+.footer {
+    background-color: #003380 !important;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 25px;
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   レスポンシブ (スマホ対応)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav a {
+        margin: 0 10px;
+    }
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    .services-grid {
+        flex-direction: column;
+    }
+}
